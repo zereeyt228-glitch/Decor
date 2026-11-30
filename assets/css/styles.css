@@ -393,7 +393,6 @@ button {
   flex-shrink: 0;
   border-radius: 0.375rem;
   object-fit: contain;
-  mix-blend-mode: multiply;
 }
 
 @media (min-width: 1024px) {
@@ -957,7 +956,6 @@ html.intro-pending.intro-tiles-ready .hero-tile {
   margin: 0.25rem 0 0.35rem;
   display: flex;
   justify-content: center;
-  mix-blend-mode: multiply;
 }
 
 .behr-hero__logo {
