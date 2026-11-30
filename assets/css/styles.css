@@ -951,7 +951,18 @@ html.intro-pending.intro-tiles-ready .hero-tile {
   flex-direction: column;
   align-items: center;
   gap: 1.35rem;
-  z-index: 2;
+}
+
+.behr-hero__logo-wrap {
+  margin: 0.25rem 0 0.35rem;
+  display: flex;
+  justify-content: center;
+  mix-blend-mode: multiply;
+}
+
+.behr-hero__logo {
+  width: clamp(220px, 28vw, 340px);
+  height: auto;
 }
 
 .behr-hero__desc {
@@ -1977,8 +1988,13 @@ html.intro-pending.intro-tiles-ready .hero-tile {
    FOOTER (Behr Multi-Column Editorial Footer)
    ========================================================================== */
 .site-footer {
-  background: var(--theme-surface-secondary);
-  border-top: 1px solid var(--theme-border-secondary);
+  background-color: #dcdad0;
+  background-image:
+    linear-gradient(rgba(220, 218, 209, 0.72), rgba(210, 208, 198, 0.78)),
+    url('../img/bg-plaster-seamless.jpg');
+  background-size: auto, 900px auto;
+  background-repeat: repeat;
+  border-top: 1px solid #c8c6bc;
   padding-block: 4rem 2rem;
 }
 
@@ -1987,7 +2003,7 @@ html.intro-pending.intro-tiles-ready .hero-tile {
   grid-template-columns: 1fr;
   gap: 2.5rem;
   padding-bottom: 3rem;
-  border-bottom: 1px solid var(--theme-border-secondary);
+  border-bottom: 1px solid #c8c6bc;
 }
 
 @media (min-width: 768px) {
@@ -2020,7 +2036,7 @@ html.intro-pending.intro-tiles-ready .hero-tile {
   display: grid;
   gap: 0.65rem;
   font-size: 0.9rem;
-  color: var(--theme-text-secondary);
+  color: var(--theme-text-primary-alt);
 }
 
 .footer-links a:hover {
@@ -2036,7 +2052,7 @@ html.intro-pending.intro-tiles-ready .hero-tile {
   justify-content: space-between;
   gap: 1rem;
   font-size: 0.85rem;
-  color: var(--theme-text-secondary);
+  color: var(--theme-text-primary-alt);
 }
 
 .footer-legal {
