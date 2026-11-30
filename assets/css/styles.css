@@ -413,13 +413,18 @@ button {
 
 .brand-lockup__title {
   font-family: var(--font-display);
-  font-size: clamp(0.95rem, 3.8vw, 1.2rem);
+  font-size: clamp(0.88rem, 3.6vw, 1.2rem);
   font-weight: 700;
   letter-spacing: -0.01em;
   color: var(--theme-text-primary);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  line-height: 1.15;
+}
+
+@media (min-width: 640px) {
+  .brand-lockup__title {
+    white-space: nowrap;
+  }
 }
 
 .brand-lockup__sub {
@@ -891,13 +896,50 @@ html.intro-pending.intro-tiles-ready .hero-tile {
   gap: 1rem;
 }
 
+.hero-mobile-strip {
+  display: none;
+}
+
 @media (max-width: 1023px) {
-  .hero-collage--left {
-    grid-template-columns: repeat(2, 1fr);
-    order: 2;
+  .behr-hero__tiles {
+    gap: 1.25rem;
+    padding-inline: 0;
   }
+  .behr-hero__center {
+    padding-inline: var(--gutter);
+  }
+  .hero-collage--left,
   .hero-collage--right {
     display: none;
+  }
+  .hero-mobile-strip {
+    display: flex;
+    gap: 0.85rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-inline: var(--gutter);
+    padding-bottom: 0.35rem;
+    scrollbar-width: none;
+  }
+  .hero-mobile-strip::-webkit-scrollbar {
+    display: none;
+  }
+  .hero-mobile-strip__item {
+    flex: 0 0 64vw;
+    max-width: 240px;
+    aspect-ratio: 1 / 1;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: var(--theme-surface-tertiary);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.06);
+    scroll-snap-align: center;
+  }
+  .hero-mobile-strip__item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
   }
 }
 
