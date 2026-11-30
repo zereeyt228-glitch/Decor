@@ -953,14 +953,16 @@ html.intro-pending.intro-tiles-ready .hero-tile {
 }
 
 .behr-hero__logo-wrap {
-  margin: 0.25rem 0 0.35rem;
+  margin: 0.1rem 0 0.25rem;
   display: flex;
   justify-content: center;
+  background: transparent;
 }
 
 .behr-hero__logo {
-  width: clamp(220px, 28vw, 340px);
+  width: clamp(280px, 34vw, 440px);
   height: auto;
+  background: transparent;
 }
 
 .behr-hero__desc {
